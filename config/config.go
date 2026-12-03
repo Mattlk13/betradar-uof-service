@@ -85,7 +85,7 @@ func Load() *Config {
 	// 检查 LARK_WEBHOOK_URL
 	larkWebhook := getEnv("LARK_WEBHOOK_URL", "")
 	if larkWebhook != "" {
-		log.Printf("[Config] ✅ LARK_WEBHOOK_URL loaded: %s (length: %d)", larkWebhook, len(larkWebhook))
+		log.Println("[Config] LARK_WEBHOOK_URL configured")
 	} else {
 		log.Println("[Config] ⚠️  LARK_WEBHOOK_URL not set")
 	}
